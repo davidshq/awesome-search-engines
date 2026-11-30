@@ -111,6 +111,7 @@ For information on building web-scale search engines see [BuildingSearchEngines.
 ### Searx/ Searxng
 * [Trom.tf](https://search.trom.tf/) - Runs on Searx.
 * [Gruble](https://gruble.de/) - 515683 - Runs on Searxng.
+* [Scaff Search](https://search.scaff.dev/) - Free web search API and MCP server for AI agents. Runs on SearXNG, no API key required.
 
 ### Indie
 * [SearchMySite](https://www.searchmysite.net/) - Indexes the indie web, open source.
